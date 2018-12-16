@@ -1,5 +1,5 @@
 ## Windows 7, 8, 10
-%localappdata%/DOSBox
+%localappdata%\DOSBox
 
 ## MacOS
 ~/Library/Preferences
