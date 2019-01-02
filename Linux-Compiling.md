@@ -1,6 +1,6 @@
 I suggest DOSBox-x instead of DOSBox just because I have yet to be able to compile the main code on Ubuntu 18.10.
 
-1. Open Terminal and type in:
+Open Terminal and type in:
 
 ```
 sudo apt-get install build-essential
