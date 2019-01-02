@@ -11,3 +11,5 @@ sudo apt install libavformat-* libswscale-* libavcodec-*
 ./configure
 make
 ```
+
+NOTE: Do not install libsdl1.2-dev package as DOSBox-X compiles with it's own SDL files.
