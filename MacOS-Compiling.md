@@ -5,5 +5,5 @@ I suggest DOSBox-x instead of DOSBox just because I have yet to be able to compi
 3. Open Terminal, type in `brew install automake`
 4. [Install MacPorts.](https://www.macports.org/install.php)
 5. In Terminal, type in `sudo port install libsdl`
-6. Get DOSBox-x source, open Terminal, CD to to the DOSBox-x source and type in `./build-macosx`:
+6. Get DOSBox-x source, open Terminal, CD to DOSBox-x source and type in `./build-macosx`.
 
